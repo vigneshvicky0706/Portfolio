@@ -1,0 +1,56 @@
+header{
+    background-color: bisque;
+    border-radius: 10px;
+    
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #09951e;
+    padding: 20px;
+}
+
+nav{
+    font-size: 35px;
+    text-align: center;
+    
+
+}
+h1 {
+    color: #941b1b;
+    text-align: center;
+}
+
+h2 {
+    color: #d7cd05;
+    margin-top: 20px;
+}
+
+p, li, label {
+    font-size: 20px;
+}
+
+form {
+    background: rgb(5, 126, 70);
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 8px;
+    width: 100%;
+    background: #333;
+    color: rgb(255, 255, 255);
+    border: none;
+}
+footer{
+    background-color: aqua;
+}
